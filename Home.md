@@ -6,7 +6,7 @@ This Repository exists because of a [great video](https://www.youtube.com/watch?
 I really wanted to test afterwards whether i was able to implement the algorithm shown in the video. 
 
 ### 0.1 Did i succeed ?
-Well yes and no. I implemented the algorithm were you move the bit. However the recursive one where you exactly remove the killed soldiers and start over again not. (as of 20.12.2019)
+Well yes and no. I implemented the algorithm where you move the bit. However the recursive one where you exactly remove the killed soldiers and start over again not. (as of 20.12.2019)
 
 ## 1.The Problem
 ### 1.1 Background
